@@ -4,8 +4,8 @@
   "description": "Create shareable romantic/apology templates with media",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && node server.js"
   },
   "dependencies": {
     "@vercel/kv": "^3.0.0",

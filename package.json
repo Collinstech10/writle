@@ -4,8 +4,8 @@
   "description": "Frontend-only romantic message creator with PIN-protected, self-expiring share links",
   "private": true,
   "scripts": {
-    "dev": "node src/server.js",
-    "start": "node src/server.js"
+    "dev": "node init && node src/server.js",
+    "start": "node init && node src/server.js"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
